@@ -1,0 +1,31 @@
+class Calculator{
+  
+  int addition(int num1, int num2){
+    return num1 + num2;
+  }
+  
+  int subtraction(int num1, int num2){
+    return num1 - num2;
+  }
+  int multiplication(int num1, int num2){
+    return num1 * num2;
+  }
+  double division(int num1, int num2){
+    return num1 / num2;
+  }
+  
+}
+
+void main(){
+  Calculator cal = new Calculator();
+  int num1 = 20;
+  int num2  = 10;
+  int addResult = cal.addition(num1,num2);
+  print(addResult);
+  int subResult = cal.subtraction(num1,num2);
+  print(subResult);
+  int productResult = cal.multiplication(num1,num2);
+  print(productResult);
+  double divisionResult = cal.division(num1,num2);
+  print(divisionResult);
+}
